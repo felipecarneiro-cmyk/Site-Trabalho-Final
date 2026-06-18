@@ -1,0 +1,387 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: 'Harmattan', sans-serif;
+    overflow-x: hidden;
+}
+.menu
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #C1D0E8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    color: black;
+    border-bottom: 1px solid #a0b0c8;
+    font-family: 'Harmattan', sans-serif;
+    z-index: 1000;
+}
+.logo img
+{
+    height: 70px;
+    width: auto;
+}
+.nav-links
+{
+    display: flex;
+    list-style: none;
+    gap: 120px;
+}
+.nav-links li
+{
+    position: relative;
+}
+.nav-links a
+{
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+.dropdown
+{
+    position: relative;
+}
+
+.submenu
+{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    list-style: none;
+    min-width: 200px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 1001;
+}
+    
+.submenu li
+{
+    padding: 10px;
+}
+
+.submenu a
+{
+    font-size: 22px;
+    display: block;
+}
+
+.submenu li:hover
+{
+    background-color: #e6e6e6;
+}
+
+.dropdown:hover .submenu
+{
+    display: block;
+}
+.perfil img
+{
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    cursor: pointer;
+}
+.banner
+{
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(to right, #002f86, #6d84b8, #d8dfea);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: visible;
+}
+
+.banner-esquerda
+{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+.banner-esquerda img
+{
+    height: 350px;
+    width: auto;
+    position: relative;
+    right: 140px;
+    bottom: 90px;
+}
+
+.banner-centro
+{
+    display:flex;
+    align-items:center;
+    gap: 20px;
+    position: relative;
+    left: 100px;
+    bottom: 10px;
+}
+
+.banner-centro h2
+{
+    color:white;
+    font-size:50px;
+    font-family:'harmattan';
+    font-weight: lighter;
+    font-weight:300;
+    padding-top: 1px;
+    position: relative;
+    left: 100px;
+    top: 20px;
+    line-height: 91%;
+}
+.banner-centro img
+{
+    width: 100%;
+    height: 200px;
+}
+
+.banner-centro h1
+{
+    color:#003399;
+    font-size:65px;
+    font-family:Arial, sans-serif;
+    font-weight:bold;
+    display: inline-block;
+    transform: rotate(6deg);
+    font-family: 'Holtwood One SC';
+    line-height: 90%;
+    position: relative;
+    top: 20px;
+}
+
+.banner-direita img
+{
+    height:500px;
+    position: relative;
+    left: 200px;
+    padding-left: 0%;
+    top: 30px;
+    padding: 0%;
+}
+
+.text-seta
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#seta
+{
+    width: 150px;
+    height: auto;
+    padding-top: 0;
+    position: relative;
+    left: 90px;
+}
+
+main
+{
+   margin-top: 100px;
+}
+
+.introducao
+{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding-left: 70px;
+}
+
+.conteudodotexto
+{
+    max-width: 500px;
+    font-size: 45px;
+    line-height: 50px;
+}
+
+.imagem-lateral img
+{
+    height: 700px;
+    width: auto;
+    margin-left: 100px;
+}
+#complemento
+{
+    text-align: center;
+    font-size: 39px;
+    line-height: 50px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+#centralizar
+{
+    text-align: center;
+    font-size: 40px;
+
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.card 
+{
+    width: 220px;
+    min-height: 350px;
+    background: #d9d9d9;
+    border-radius: 25px;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img 
+{
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+.card p
+{
+    font-size: 25px;
+}
+.card h4
+{
+    font-size: 35px;
+}
+#rotacao_ficha
+{
+    transform: rotate(3deg);
+}
+
+#convite
+{
+    font-size: 37px;
+    text-align: center;
+    line-height: 80%;
+    margin-top: 50px;
+    font-weight: lighter;
+    margin-bottom: 50px;
+}
+.area-botao {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.botao {
+    height: 100px;
+    padding: 0 180px;
+    border: none;
+    border-radius: 12px;
+    background: #003da5;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.footer{
+    background: linear-gradient(to right,#b8c2d6,#003399);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    padding:20px 50px;
+    gap:40px;
+    flex-wrap:wrap;
+}
+.footer .hr
+{
+    background: white;
+    align-items: center;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.footer-logo img{
+    max-height:80px;
+}
+
+.footer-logo .sesi{
+    max-height:30px;
+}
+
+.footer-menu h3{
+    margin-bottom:10px;
+    font-weight:normal;
+    border-bottom:1px solid white;
+    display:inline-block;
+    padding-bottom:5px;
+    font-size: 50px;
+}
+
+.footer-menu ul{
+    list-style:none;
+}
+
+.footer-menu li{
+    margin:10px 0;
+}
+
+.footer-menu a{
+    color:white;
+    text-decoration:none;
+    font-size: 30px;
+}
+
+.footer-menu a:hover{
+    text-decoration:underline;
+}
+
+.footer-missao{
+    max-width:350px;
+    line-height:1.6;
+    font-size: 30px;
+    text-align: center;
+}
+
+.footer-contato{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    font-size: 20px;
+}
+
+.footer-contato .item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-contato img{
+    width:45px;
+    height:45px;
+}
+
+.copyright{
+    background: linear-gradient(to right,#b8c2d6,#003399);
+    color:white;
+    text-align:center;
+    padding-bottom:15px;
+    font-size:18px;
+    position: relative;
+}

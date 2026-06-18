@@ -1,0 +1,403 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: 'Harmattan', sans-serif;
+}
+.menu
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #C1D0E8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    color: black;
+    border-bottom: 1px solid #a0b0c8;
+    font-family: 'Harmattan', sans-serif;
+    z-index: 1000;
+}
+.logo img
+{
+    height: 70px;
+    width: auto;
+}
+.nav-links
+{
+    display: flex;
+    list-style: none;
+    gap: 120px;
+}
+.nav-links li
+{
+    position: relative;
+}
+.nav-links a
+{
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+.dropdown
+{
+    position: relative;
+}
+
+.submenu
+{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    list-style: none;
+    min-width: 200px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 1001;
+}
+    
+.submenu li
+{
+    padding: 10px;
+}
+
+.submenu a
+{
+    font-size: 22px;
+    display: block;
+}
+
+.submenu li:hover
+{
+    background-color: #e6e6e6;
+}
+
+.dropdown:hover .submenu
+{
+    display: block;
+}
+.perfil img
+{
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.banner {
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(90deg, #0a2f8f 0%,#0a2f8f 40%,#2f6dff 50%,#0a2f8f 60%,#0a2f8f 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin-top: 100px;
+}
+
+.banner h1 {
+    font-size: 160px;
+    font-weight: normal;
+    color: black;
+}
+
+.icone {
+    width: 160px;
+    height: 160px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 270px;
+    height: 110px;
+    background: linear-gradient(135deg, #0045c7 0%, #002ca3 100%);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    position: relative;
+}
+
+.card img{
+    width: 170px;
+    height: auto;
+    position: absolute;
+    left: -60px;
+    top: -60px;
+}
+
+.card p{
+    color: white;
+    font-size: 30px;
+    margin-left: 60px;
+    line-height: 1.3;
+}
+
+#incrisao
+{
+    width: 140px;
+    height: auto;
+    position: absolute;
+    left: -40px;
+    top: -40px;
+}
+
+#calendario
+{
+    width: 120px;
+    height: auto;
+    position: absolute;
+    left: -40px;
+    top: -40px;
+}
+
+#raio
+{
+    width: 190px;
+    height: auto;
+    position: absolute;
+    left: -80px;
+    top: -70px;
+}
+
+.banner_2
+{
+    width: 100%;
+    height: 220px;
+    background: #012B7F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin-top: 100px;
+}
+
+.banner_2 img
+{
+    width: 220px;
+    height: 220px;
+}
+
+.banner_2 h2
+{
+    font-size: 60px;
+    font-weight: 500;
+    text-align: center;
+    color: white;
+}
+
+.pessoas
+{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.grupodepessoas
+{
+    text-align: center;
+    color: #002d87;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.card_pessoa
+{
+    width: 580px;
+    min-height: 580px;
+    background: linear-gradient(to bottom, #6f9bea, #003078);
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 100px;
+}
+
+
+.representante
+{
+    width: 220px;
+    text-align: center;
+    color: white;
+}
+
+.representante img
+{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.representante h3{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.representante p{
+    font-size: 30px;
+    line-height: 1.5;
+}
+
+
+.exercicios
+{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.exercicios-titulo
+{
+    color: #012B7F;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    align-items: center;
+    text-align: center;
+    font-size: 80px;
+}
+
+.bloco_exercicios
+{
+    width: 320px;
+    height: 210px;
+    background:linear-gradient(to right, #002ca3 0%, #0052ec 100%);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    position: relative;
+}
+
+.bloco_exercicios p{
+    color: white;
+    font-size: 50px;
+    margin-left: 60px;
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+.bloco_exercicios a
+{
+    text-decoration: none;
+    color: white;
+}
+
+#diminuir
+{
+    font-size: 45px;
+}
+
+.footer
+{
+    background: linear-gradient(to right,#b8c2d6,#003399);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    padding:20px 50px;
+    gap:40px;
+    flex-wrap:wrap;
+}
+.footer .hr
+{
+    background: white;
+    align-items: center;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.footer-logo img{
+    max-height:80px;
+}
+
+.footer-logo .sesi{
+    max-height:30px;
+}
+
+.footer-menu h3{
+    margin-bottom:10px;
+    font-weight:normal;
+    border-bottom:1px solid white;
+    display:inline-block;
+    padding-bottom:5px;
+    font-size: 50px;
+}
+
+.footer-menu ul{
+    list-style:none;
+}
+
+.footer-menu li{
+    margin:10px 0;
+}
+
+.footer-menu a{
+    color:white;
+    text-decoration:none;
+    font-size: 30px;
+}
+
+.footer-menu a:hover{
+    text-decoration:underline;
+}
+
+.footer-missao{
+    max-width:350px;
+    line-height:1.6;
+    font-size: 30px;
+    text-align: center;
+}
+
+.footer-contato{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    font-size: 20px;
+}
+
+.footer-contato .item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-contato img{
+    width:45px;
+    height:45px;
+}
+
+.copyright{
+    background: linear-gradient(to right,#b8c2d6,#003399);
+    color:white;
+    text-align:center;
+    padding-bottom:15px;
+    font-size:18px;
+    position: relative;
+}
